@@ -4,23 +4,25 @@ module.exports = {
   title: "Persona AI Face Swap",
 
   description:
-    "Real-time AI face swap for macOS, Windows, and Linux with CoreML, CUDA, and DirectML acceleration.",
+    "Real-time AI face swap with CoreML acceleration for macOS.",
 
   icon: "icon.png",
 
-  menu: async (kernel) => {
+  menu: async () => {
     return [
       {
         text: "Install",
-        href: "install.sh"
+        type: "run",
+        params: {
+          path: "install.js"
+        }
       },
       {
         text: "Start",
-        href: "start.sh"
-      },
-      {
-        text: "GitHub",
-        href: "https://github.com/UtkarshChakrwarti/Persona-AI-Face-Swap"
+        type: "run",
+        params: {
+          path: "start.js"
+        }
       }
     ]
   }

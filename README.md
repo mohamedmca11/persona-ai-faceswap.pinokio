@@ -1,31 +1,17 @@
 # Persona AI Face Swap — Pinokio Edition
 
-One-click Pinokio wrapper for Persona-AI-Face-Swap.
+Updated Pinokio JS-action version compatible with newer Pinokio releases.
 
 ## Features
 
-- macOS Apple Silicon support
+- Apple Silicon support
 - CoreML acceleration
 - One-click install
 - One-click launch
 - Pinokio compatible
-- Face swap + live webcam
 
-## Installation
+## Usage
 
-Open Pinokio and import this repository.
-
-Then click:
-- Install
-- Start
-
-## Requirements
-
-- macOS
-- Homebrew
-- Python 3.11
-- ffmpeg
-
-## Original Project
-
-https://github.com/UtkarshChakrwarti/Persona-AI-Face-Swap
+1. Import into Pinokio
+2. Click Install
+3. Click Start
